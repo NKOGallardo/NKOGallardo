@@ -89,5 +89,5 @@
 ---
 
 <p align="center">
-  ⚡ BUILDING ONLINE POSSIBILITIES ⚡
+  ⚡ BUILDING ⚡
 </p>
