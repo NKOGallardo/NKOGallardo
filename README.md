@@ -75,7 +75,7 @@
 - 🤖 Eletronics
 - 🌐 Full-stack Web Development
 - ⚡ Performance Optimization
-- 🔥 Firebase & Cloud Services
+- 🛠 Web design 
 - 🧠 Human-centered Accessibility
 
 ---
