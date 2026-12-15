@@ -13,7 +13,7 @@
 🏆 Top 5 Electronics - district second round<br>
 🏉 Rugby player — discipline translates directly into my code<br>
 ⚙️ Focus: frontend engineering and production-quality web products<br>
-😑 mean while im going to grade 12 next year 🌟 2027 <br
+😑 mean while im going to grade 12 next year 🌟 2027 <br>
 📍 Based in South Africa<br>
 
 **Let's connect** (☞ﾟヮﾟ)👉 <a href="https://nkogallardo.link/#contact">Contact Me</a><p> 
