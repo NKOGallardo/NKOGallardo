@@ -84,7 +84,7 @@
 
 - 🏉 Rugby (discipline & pressure games)
 - 💪 Calisthenics (control & endurance)
-- 🎮 Minecraft (creative systems thinking) for now im offline
+- 🎮 Minecraft (creative systems thinking)
 - 🎌 Anime (visual inspiration)
 - ⚙️ Arduino (hardware experiments)
 ---
