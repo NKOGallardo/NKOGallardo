@@ -74,6 +74,7 @@
 
 - 🤖 Eletronics
 - 🌐 Full-stack Web Development
+- 🤖 AI engineering 
 - ⚡ Performance Optimization
 - 🛠 Web design 
 - 🧠 Human-centered Accessibility
