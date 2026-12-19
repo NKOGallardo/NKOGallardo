@@ -39,7 +39,7 @@
 ### CORE FRONTEND
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,expressjs,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,py,react,ts,expressjs,vite" />
 </p>
 
 ### BACKEND / DATA LAYER
